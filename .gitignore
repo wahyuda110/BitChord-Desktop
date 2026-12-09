@@ -1,0 +1,64 @@
+# Gradle
+.gradle/
+.vscode/
+/build/
+/app/build/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Node / pnpm / Electron build outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-windows/
+web/desktop/build/
+.output/
+.wxt/
+*.tsbuildinfo
+
+# Local configuration & secrets — never commit
+local.properties
+.env.local
+.env.*.local
+keystore.properties
+*.jks
+*.keystore
+*.cookies*
+window-state.json
+
+# Kotlin / Android Studio / IntelliJ
+.kotlin/
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Log / OS / scratch files
+*.log
+.DS_Store
+Thumbs.db
+.shots/
+.tmp_verify/
+.debug/
+plan.md
+
+# AI agent configuration
+AGENTS.md
+/output/
+.claude/
+
+# Built release binaries — distributed via GitHub Releases, never committed to git
+*.apk
+*.aab
+*.exe
+*.blockmap
+*.7z
+*.nupkg

@@ -1,0 +1,226 @@
+/*
+ * Design tokens, taken from the measurements in web/docs/apple-music-dom.md.
+ *
+ * The names follow Apple's own token names, so a value can be checked against
+ * the report by name. Light first, then dark under prefers-color-scheme.
+ *
+ * Apple serves higher-contrast text alphas and a deeper key colour to browsers
+ * without the system SF font. BitChord renders DM Sans everywhere, so those
+ * variants are the ones used here (report §9).
+ */
+
+:root {
+  /* ---- Type ------------------------------------------------------------ */
+  --font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* font: <weight> <size>/<line-height> (report §10) */
+  --header-emphasized: 700 34px / 40px var(--font-family);
+  --large-title: 400 26px / 32px var(--font-family);
+  --large-title-emphasized: 700 26px / 32px var(--font-family);
+  --title-1-emphasized: 700 22px / 26px var(--font-family);
+  --title-2: 400 17px / 22px var(--font-family);
+  --title-2-emphasized: 700 17px / 22px var(--font-family);
+  --title-3: 400 15px / 20px var(--font-family);
+  --title-3-emphasized: 600 15px / 20px var(--font-family);
+  --body: 400 13px / 16px var(--font-family);
+  --body-emphasized: 600 13px / 16px var(--font-family);
+  --body-tall: 400 13px / 18px var(--font-family);
+  --headline: 700 13px / 16px var(--font-family);
+  --body-reduced: 400 14px / 20px var(--font-family);
+  --callout: 400 12px / 15px var(--font-family);
+  --callout-medium: 500 12px / 15px var(--font-family);
+  --callout-emphasized: 600 12px / 15px var(--font-family);
+  --subhead-emphasized: 600 11px / 14px var(--font-family);
+  --caption-2: 500 10px / 13px var(--font-family);
+  --footnote: 400 11px / 14px var(--font-family);
+
+  /* ---- Layout ------------------------------------------------------------ */
+  --web-navigation-width: 248px;
+  --body-gutter: 24px;
+  --player-pill-height: 58px;
+  --player-bottom-offset: 18px;
+  --side-panel-width: 344px;
+  --mobile-top-bar-height: 52px;
+  --mini-player-height: 52px;
+
+  /* ---- Radii ------------------------------------------------------------- */
+  --radius-artwork-small: 6px; /* 40px track rows, horizontal lockups */
+  --radius-artwork-medium: 8px; /* square lockups */
+  --radius-artwork-large: 12px; /* album header, editorial cards */
+  --radius-nav-item: 8px;
+  --radius-track-row: 7px;
+  --radius-pill: 1000px;
+
+  /* ---- Motion ------------------------------------------------------------ */
+  --ease-out-panel: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --duration-panel: 0.28s;
+  --global-transition: opacity 0.12s ease-in;
+  --duration-arrow: 0.22s;
+
+  /* ---- z-index ----------------------------------------------------------- */
+  --z-default: 1;
+  --z-bubbles: 50;
+  --z-gpu: 1001;
+  --z-web-chrome: 9901;
+  --z-contextual-menus: 9951;
+  --z-modal: 10001;
+
+  /* ---- Morbit Liquid Glass Audiophile Palette (default) ------------------ */
+  color-scheme: dark;
+
+  --pageBG: #120e10;
+  --pageBG-rgb: 18, 14, 16;
+
+  --systemPrimary: #f4f4f6;
+  --systemSecondary: #a8a2a8;
+  --systemTertiary: #756e75;
+  --systemQuaternary: rgba(255, 255, 255, 0.13);
+  --systemQuinary: rgba(255, 255, 255, 0.06);
+
+  --systemPrimary-onDark: #f4f4f6;
+  --systemSecondary-onDark: #a8a2a8;
+  --systemTertiary-onDark: #756e75;
+
+  --keyColor: #ff385c;
+  --keyColor-rgb: 255, 56, 92;
+  --keyColor-rollover: #ff5272;
+  --keyColor-pressed: #e6294b;
+  --keyColorBG: #ff385c;
+  --selectionColor: #ff385c;
+  --keyColor-focus-color: rgba(var(--keyColor-rgb), 0.5);
+
+  /* Brand & Audiophile Certification Tokens */
+  --morbit-emerald: #08b66e;
+  --morbit-cyan: #22d3ee;
+  --morbit-gold: #f5c451;
+  --morbit-live: #ff385c;
+
+  --systemRed: #ff453a;
+  --systemGreen: #30d158;
+  --systemBlue: #24b6f7;
+  --systemGray: #9e989e;
+  --systemGray2: #6c666c;
+  --systemGray3: #4b464b;
+  --systemGray4: #312b2f;
+  --systemGray5: #211c20;
+  --systemGray6: #181316;
+
+  --labelDivider: rgba(255, 255, 255, 0.085);
+  --vibrantDivider: rgba(255, 255, 255, 0.13);
+
+  --glassMaterialBackground: rgba(26, 21, 26, 0.46);
+  --glassMaterialShadowColor: rgba(0, 0, 0, 0.48);
+  --glassMaterialInnerStroke: #ffffff;
+  --glassMaterialInnerStrokeAlpha: 0.16;
+  --glassMaterialBackdropFilter: saturate(200%) blur(30px);
+
+  --systemStandardThinMaterialSover: rgba(26, 21, 26, 0.56);
+  --systemStandardThickMaterialSover: rgba(24, 20, 25, 0.78);
+  --systemHeaderMaterialSover: rgba(20, 16, 20, 0.58);
+
+  --navSidebarSelectedState: rgba(255, 255, 255, 0.09);
+  --tracklistHoverColor: rgba(255, 255, 255, 0.055);
+  --shelfBG: rgba(255, 255, 255, 0.045);
+  --opaqueShelfBG: #191417;
+  --footerBg: #141012;
+  --lockupHoverBGColor: rgba(255, 255, 255, 0.085);
+  --genericJoeColor: #1f1a1d;
+  --modalScrimColor: rgba(0, 0, 0, 0.72);
+  --searchBarBorderColor: rgba(255, 255, 255, 0.13);
+  --segmentedControlBG: rgba(255, 255, 255, 0.07);
+  --segmentedControlSelectedBG: rgba(255, 255, 255, 0.14);
+  --button-pill-color: #0e0c0e;
+  --button-pill-background-color: #f4f4f6;
+  --radiosityShadowColor: rgba(0, 0, 0, 0.5);
+  --dialogShadowColor: rgba(0, 0, 0, 0.68);
+  --contextMenuOverrideTextColor: #ff453a;
+  --nowPlayingBackdropBG: #191417;
+
+  /* Artwork's 0.5px inner stroke */
+  --containerInnerStroke: #ffffff;
+  --containerInnerStrokeAlpha: 0.1;
+
+  /* Skeleton fill and shimmer highlight. */
+  --skeleton-fill: rgba(255, 255, 255, 0.06);
+  --skeleton-shimmer: rgba(255, 255, 255, 0.1);
+}
+
+@media (min-width: 1000px) {
+  :root {
+    --body-gutter: 36px;
+  }
+}
+
+@media (min-width: 484px) and (max-width: 767.31px) {
+  :root {
+    --web-navigation-width: 33.8842975207vw;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+
+/* Increased contrast: drop the translucency, as Apple's _IC tokens do. */
+@media (prefers-contrast: more) {
+  :root {
+    --glassMaterialBackground: #f2f2f2;
+    --glassMaterialBackdropFilter: none;
+    --systemSecondary: #000000c2;
+    --labelDivider: #0000004d;
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --glassMaterialBackground: #0e0e0e;
+    --systemSecondary: #ffffffb3;
+    --labelDivider: #ffffff4d;
+  }
+}
+
+/*
+ * Artwork tint on album and playlist pages (lib/usePageTint.ts): the page's
+ * labels recoloured for the artwork's own background.
+ */
+[data-tint='dark'] {
+  --systemPrimary: #ffffffeb;
+  --systemSecondary: color-mix(in srgb, #ffffff 64%, var(--page-tint));
+  --systemTertiary: color-mix(in srgb, #ffffff 40%, var(--page-tint));
+  --labelDivider: #ffffff1f;
+  --tracklistHoverColor: #ffffff14;
+  --systemQuinary: #ffffff12;
+  --systemQuaternary: #ffffff24;
+  --button-pill-color: #000000;
+  --button-pill-background-color: #ffffff;
+  --genericJoeColor: color-mix(in srgb, #ffffff 10%, var(--page-tint));
+}
+
+[data-tint='light'] {
+  --systemPrimary: #000000e0;
+  --systemSecondary: color-mix(in srgb, #000000 60%, var(--page-tint));
+  --systemTertiary: color-mix(in srgb, #000000 40%, var(--page-tint));
+  --labelDivider: #0000001f;
+  --tracklistHoverColor: #00000012;
+  --systemQuinary: #0000000f;
+  --systemQuaternary: #00000024;
+  --button-pill-color: #ffffff;
+  --button-pill-background-color: #000000;
+  --genericJoeColor: color-mix(in srgb, #000000 8%, var(--page-tint));
+  color: var(--systemPrimary);
+}
+
+/*
+ * The full-screen player always stands on a dark mesh, so it takes the
+ * on-dark colours whatever the page's appearance.
+ */
+[data-full-screen] {
+  color-scheme: dark;
+  --systemPrimary: var(--systemPrimary-onDark);
+  --systemSecondary: var(--systemSecondary-onDark);
+  --systemTertiary: var(--systemTertiary-onDark);
+  --systemQuaternary: #ffffff2e;
+  --systemQuinary: #ffffff1a;
+}

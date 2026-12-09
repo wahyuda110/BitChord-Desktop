@@ -1,0 +1,18 @@
+{
+    "syncedAt":  "2026-12-06T20:59:17.2293832Z",
+    "mornyeCore":  {
+                       "repo":  "https://github.com/mornyeapp/Mornye",
+                       "headSha":  null
+                   },
+    "mornyeExtensions":  {
+                             "repo":  "https://github.com/mornyeapp/Mornye-Extension",
+                             "registryUrl":  "https://raw.githubusercontent.com/mornyeapp/Mornye-Extension/main/registry.json",
+                             "headSha":  "0700737340fa7d4ab26f630ac8ad74857af397ea",
+                             "extensionCount":  14,
+                             "updatedAt":  "2026-12-06T00:00:00Z"
+                         },
+    "bitchordCore":  {
+                         "repo":  "https://github.com/kushagrasinghx/BitChord",
+                         "headSha":  "a085ac6fa7690f017f10ad49a22992c68061cd5f"
+                     }
+}

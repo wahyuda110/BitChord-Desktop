@@ -1,0 +1,36 @@
+appId: com.bitchord.app
+productName: BitChord
+copyright: Copyright © 2026 BitChord (GPL-3.0)
+directories:
+  output: ../../dist-windows
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+extraResources:
+  - from: ../app/dist
+    to: app-dist
+  - from: build
+    to: assets
+npmRebuild: false
+asar: true
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+portable:
+  artifactName: BitChord-${version}-portable.exe
+nsis:
+  guid: 05b721ac-9e5c-5520-8436-e4034ae4ef57
+  artifactName: BitChord-Setup-${version}.exe
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: BitChord

@@ -1,0 +1,44 @@
+{
+  "name": "@morbit/mornye-addon-bridge",
+  "version": "1.0.0",
+  "description": "Isolated Mornye .sflx extension runtime, registry sync, binary audio prober, and Local Vault downloader for Morbit",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./types": {
+      "types": "./src/types.ts",
+      "default": "./src/types.ts"
+    },
+    "./probe": {
+      "types": "./src/audioProbe.ts",
+      "default": "./src/audioProbe.ts"
+    },
+    "./tags": {
+      "types": "./src/tagReader.ts",
+      "default": "./src/tagReader.ts"
+    },
+    "./zip": {
+      "types": "./src/zip.ts",
+      "default": "./src/zip.ts"
+    },
+    "./blowfish": {
+      "types": "./src/blowfish.ts",
+      "default": "./src/blowfish.ts"
+    },
+    "./session-utils": {
+      "types": "./src/sessionUtils.ts",
+      "default": "./src/sessionUtils.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^7.0.2"
+  }
+}

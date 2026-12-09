@@ -1,0 +1,27 @@
+{
+  "name": "@bitchord/desktop",
+  "version": "1.14.0",
+  "description": "BitChord Desktop — Audiophile Music Player for Windows",
+  "private": true,
+  "author": "BitChord",
+  "license": "GPL-3.0",
+  "main": "dist/main.cjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsup",
+    "start": "electron .",
+    "pack:win": "electron-builder --win portable nsis --x64"
+  },
+  "dependencies": {
+    "@bitchord/shared": "workspace:*",
+    "@morbit/bitchord-addon-bridge": "workspace:*",
+    "@morbit/mornye-addon-bridge": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2"
+  }
+}
