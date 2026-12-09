@@ -61,36 +61,41 @@ Personalized *Recently Played*, *Song mixes*, and *Listen again* shelves framed 
 ![BitChord Desktop — Home](docs/screenshots/01-home.png)
 
 ### 2. Full-Screen Now Playing & Synchronized Lyrics
-Immersive full-screen player with dynamic blurred artwork, **High quality** audio pipeline inspection pill, transport controls, and smooth word/line-synced lyrics.
+Immersive full-screen player with dynamic blurred artwork, **High quality** audio pipeline inspection pill, transport controls, and smooth line-synced lyrics.
 
 ![BitChord Desktop — Full-Screen Now Playing & Lyrics](docs/screenshots/02-now-playing-lyrics.png)
 
-### 3. Personalized Radio & Mood Mixes
+### 3. Dynamic Mesh Backdrop & Word-by-Word Karaoke Lyrics
+Live album-colored mesh gradient backdrop paired with syllable-accurate word-by-word karaoke highlighting, queue context indicator (*Playing from Your Top Songs 2023*), and one-click audio pipeline inspection.
+
+![BitChord Desktop — Word-by-Word Karaoke Lyrics & Dynamic Mesh Backdrop](docs/screenshots/09-word-synced-lyrics.png)
+
+### 4. Personalized Radio & Mood Mixes
 Android-parity Radio hub featuring *My Supermix* and *Liked Music* signature tiles, personalized *Your Mixes* (`My Mix 1–6`), and curated mood stations such as *Chill* and *Focus*.
 
 ![BitChord Desktop — Radio](docs/screenshots/03-radio.png)
 
-### 4. Unified Library & Embossed *Your Listening Experience* Cards
+### 5. Unified Library & Embossed *Your Listening Experience* Cards
 Library hub highlighting your listening stats on embossed cards (*Minutes Listened*, *Top Song*, *Top Artist*, *Top Album*), quick links to *Downloads*, *Local Music*, and *Spotify*, followed by your *Playlists* and *Artists*.
 
 ![BitChord Desktop — Library](docs/screenshots/04-library-experience.png)
 
-### 5. Multi-Source Search (YouTube Music · Spotify · Addons)
+### 6. Multi-Source Search (YouTube Music · Spotify · Addons)
 Unified search bar with an inline dropdown to switch seamlessly between **YouTube**, **Spotify**, and **Addons**, plus rich *Moods & moments* and *Genres* browse grids.
 
 ![BitChord Desktop — Multi-Source Search](docs/screenshots/05-multi-source-search.png)
 
-### 6. BitChord Lossless Addons & Quality Matching
+### 7. BitChord Lossless Addons & Quality Matching
 Manage Android-compatible HTTP Addons, Spine JS Module indexes, and the built-in JioSaavn 320 kbps AAC provider with quality selection, lossless output toggle, strict duration/artist match controls, and live quick-test search.
 
 ![BitChord Desktop — Addons Manager](docs/screenshots/06-lossless-addons.png)
 
-### 7. Custom 10-Band Studio EQ & Real-Time Audio Signal Telemetry *(Custom Addition)*
+### 8. Custom 10-Band Studio EQ & Real-Time Audio Signal Telemetry *(Custom Addition)*
 Custom-engineered desktop **Studio EQ** with a draggable real-time frequency response curve, live spectrum visualization, **Bass / Treble / StereoX** rotary knobs, 10-band vertical faders, 16 presets + custom preset saving, Preamp & Brickwall Limiter, and live **Audio Signal** telemetry.
 
 ![BitChord Desktop — Custom Studio EQ](docs/screenshots/07-studio-eq.png)
 
-### 8. Settings, 20-Language Support & Integrations
+### 9. Settings, 20-Language Support & Integrations
 Configure App Language (20 languages, English default), YouTube Music & Spotify sign-in, Discord Rich Presence, Desktop Bridge status, Apple Music artwork enhancements, Listen Together, playback crossfade/Automix, and offline storage folders.
 
 ![BitChord Desktop — Settings](docs/screenshots/08-settings-localization.png)
