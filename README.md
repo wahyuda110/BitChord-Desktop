@@ -23,7 +23,8 @@
 
 - **Official Original Project (Android, Wear OS, TV & Web):** [https://github.com/kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)
   The original BitChord pioneered a fast, privacy-respecting music experience combining YouTube Music, Spotify playlists, synchronized word-by-word lyrics, Listen Together parties, Automix DJ beat-matched transitions, and extensible Lossless Addons.
-- **This Repository (Windows Desktop Edition):** [https://github.com/wahyuda110/BitChord-Desktop](https://github.com/wahyuda110/BitChord-Desktop)
+- **Official GitHub Fork (Windows Desktop Edition):** [https://github.com/wahyuda110/BitChord](https://github.com/wahyuda110/BitChord) (`forked from kushagrasinghx/BitChord`)
+- **Standalone Desktop Release Mirror & Auto-Updater Feed:** [https://github.com/wahyuda110/BitChord-Desktop](https://github.com/wahyuda110/BitChord-Desktop)
   Ports the full BitChord experience into a standalone Windows `.exe` application (NSIS Installer & Portable executable built with Gradle + Electron) with a native desktop bridge (no browser extension required), **Refractive Liquid Glass UI**, Android-parity **Radio** & **Library / Your Listening Experience** views, **Offline FLAC / M4A / Opus Downloads & Local Music Scanner**, **20-Language Localization**, **Real-Time GitHub Update Checker**, and my own custom-built **10-Band Studio EQ**.
 
 ---
@@ -163,5 +164,5 @@ corepack pnpm --dir web --filter @bitchord/app test
 ## Credits & License
 
 - **Original BitChord Project:** Created by [Kushagra Singh (`kushagrasinghx`)](https://github.com/kushagrasinghx/BitChord) and contributors.
-- **Windows Desktop Edition & Custom Studio EQ:** Ported and extended by [Wahyuda (`wahyuda110`)](https://github.com/wahyuda110/BitChord-Desktop).
+- **Windows Desktop Edition & Custom Studio EQ:** Ported and extended by [Wahyuda (`wahyuda110`)](https://github.com/wahyuda110/BitChord) ([`BitChord` Fork](https://github.com/wahyuda110/BitChord) · [`BitChord-Desktop`](https://github.com/wahyuda110/BitChord-Desktop)).
 - **License:** Distributed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE) for full terms.
