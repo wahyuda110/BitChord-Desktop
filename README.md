@@ -11,7 +11,7 @@
 [![Build](https://img.shields.io/badge/Build-Gradle%20%2B%20Electron-22c55e?style=for-the-badge)](build.gradle.kts)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)](LICENSE)
 
-[Download Latest Release](https://github.com/wahyuda110/BitChord-Desktop/releases/latest) · [Official BitChord (Android & Web)](https://github.com/kushagrasinghx/BitChord) · [Features](#features) · [Screenshots](#hd-preview-gallery) · [Build from Source](#build-from-source)
+[Download Latest Release](https://github.com/wahyuda110/BitChord/releases/latest) · [Official GitHub Fork (`wahyuda110/BitChord`)](https://github.com/wahyuda110/BitChord) · [Upstream BitChord (Android & Web)](https://github.com/kushagrasinghx/BitChord) · [Screenshots](#hd-preview-gallery) · [Build from Source](#build-from-source)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 ## About This Project & Upstream Attribution
 
-**BitChord Desktop for Windows** (`wahyuda110/BitChord-Desktop`) is a native Windows desktop port and audiophile edition derived from the official open-source **[BitChord](https://github.com/kushagrasinghx/BitChord)** project created by **Kushagra Singh** and the BitChord contributors.
+**BitChord Desktop for Windows** ([`wahyuda110/BitChord`](https://github.com/wahyuda110/BitChord) · [`wahyuda110/BitChord-Desktop`](https://github.com/wahyuda110/BitChord-Desktop)) is a native Windows desktop port and audiophile edition derived from the official open-source **[BitChord](https://github.com/kushagrasinghx/BitChord)** project created by **Kushagra Singh** and the BitChord contributors.
 
 - **Official Original Project (Android, Wear OS, TV & Web):** [https://github.com/kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)
   The original BitChord pioneered a fast, privacy-respecting music experience combining YouTube Music, Spotify playlists, synchronized word-by-word lyrics, Listen Together parties, Automix DJ beat-matched transitions, and extensible Lossless Addons.
